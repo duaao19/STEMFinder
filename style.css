@@ -1,0 +1,134 @@
+body {
+    background-color: #080e1c;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #60a5fa;
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #121c2e;
+    border-bottom: 1px solid #334155;
+}
+
+input {
+    background-color: #121c2e;
+    color: white;
+    padding: 15px;
+    width: 300px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.logo {
+    color: #60a5fa;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+body {
+    margin: 0;
+}
+
+#explore {
+    padding: 50px 40px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #121c2e;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+    background-color: #1e293b;
+}
+
+.card h3 {
+    color: #60a5fa;
+}
+
+#opportunities {
+    padding: 30px 40px 60px;
+}
+
+.opportunity-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.opportunity {
+    background-color: #121c2e;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+}
+
+.tag {
+    background-color: #1e3a5f;
+    color: #60a5fa;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.opportunity a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.opportunity a:hover {
+    text-decoration: underline;
+}
+
