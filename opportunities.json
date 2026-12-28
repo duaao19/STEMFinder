@@ -1,0 +1,19 @@
+[
+    {
+        "name": "The Junior Academy",
+        "organization": "New York Academy of Sciences",
+        "category": "Research",
+        "location": "Virtual",
+        "eligibility": "Ages 13-17",
+        "link": "https://www.nyas.org/"
+    },
+
+    {
+        "name": "NASA Space Apps Challenge",
+        "organization": "NASA",
+        "category": "Competition",
+        "location": "Global",
+        "eligibility": "All ages",
+        "link": "https://www.spaceappschallenge.org/" 
+    }
+]

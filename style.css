@@ -132,3 +132,9 @@ body {
     text-decoration: underline;
 }
 
+#search-results {
+    max-width: 700px;
+    margin: 20px auto;
+    display: grid;
+    gap: 15px;
+}
