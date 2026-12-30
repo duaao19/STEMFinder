@@ -3,6 +3,7 @@
 
 <head>
     <title>STEMFinder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -13,7 +14,7 @@
             <a href="#">Home</a>
             <a href="#explore">Explore</a>
             <a href="#saved">Saved</a>
-            <a href="#about">About</a>
+            <a href="about.html">About</a>
         </nav>
     </header>
     <h1>STEMFinder</h1>
@@ -21,6 +22,32 @@
     <p>Find internships, research programs and STEM opportunities.</p>
     <input type="text" id="search-input" placeholder="Search opportunities...">
     <button id="search-button">Search</button>
+    <div class="filters">
+        <select id="category-filter">
+            <option value="">All Categories</option>
+            <option value="Internship">Internships</option>
+            <option value="Research">Research</option>
+            <option value="Competition">Competitions</option>
+            <option value="Summer Program">Summer Programs</option>
+        </select>
+
+        <select id="location-filter">
+            <option value="">All Locations</option>
+            <option value="Virtual">Virtual</option>
+            <option value="Global">Global</option>
+            <option value="United States">United States</option>
+            <option value="Canada">Canada</option>
+            <option value="United States / Canada">US & Canada</option>
+        </select>
+
+        <select id="cost-filter">
+            <option value="">All Costs</option>
+            <option value="Free">Free</option>
+            <option value="Paid">Paid</option>
+            <option value="Not published">Cost Not Published</option>
+        </select>
+        <button id="reset-filters">Reset Filters</button>
+    </div>
     <div id="search-results"></div>
     <section id="explore">
         <h2>Explore by Category</h2>
@@ -46,6 +73,9 @@
                 <p>Learn beyond the classroom.</p>
             </div>
         </div>
+
+        <div id="category-results"></div>
+    
     </section>
     <section id="opportunities">
         <h2>Featured Opportunities</h2>
@@ -53,6 +83,16 @@
         <div class="opportunity-list" id="opportunity-list">
         </div>
     </section>
+
+    <section id="saved">
+        <h2>Saved Opportunities</h2>
+        <div class="opportunity-list" id="saved-list"></div>
+    </section>
+
+    <footer>
+        <p>2027 STEMFinder</p>
+        <p>Built for Hack Club Crossroads</p>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
